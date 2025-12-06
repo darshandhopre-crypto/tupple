@@ -1,2 +1,0 @@
-# tupp # tupp
-# tupple
